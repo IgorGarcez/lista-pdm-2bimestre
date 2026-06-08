@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lista PDM 2BIM</string>
+    <string name="hint_title">Título da tarefa *</string>
+    <string name="hint_description">Descrição (opcional)</string>
+    <string name="label_priority">Prioridade</string>
+    <string name="label_category">Categoria</string>
+    <string name="label_due_date">Data de Vencimento</string>
+    <string name="no_date_selected">Nenhuma data selecionada</string>
+    <string name="pick_date">Selecionar data</string>
+    <string name="clear_date">Limpar data</string>
+    <string name="save_task">Salvar Tarefa</string>
+    <string name="action_search">Pesquisar</string>
+    <string name="action_delete_completed">Limpar concluídas</string>
+    <string name="empty_tasks">Nenhuma tarefa encontrada.\nToque em + para adicionar!</string>
+    <string name="add_task">Adicionar tarefa</string>
+</resources>
